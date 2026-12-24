@@ -1,5 +1,7 @@
 # OMA-MiniInfo
 
+![OMA-MiniInfo screenshot](docs/screenshot-2.png)
+
 ![OMA-MiniInfo screenshot](docs/screenshot.png)
 
 ## v3 (0.4.0) — common progress status (do not build v2 or older)
