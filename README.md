@@ -1,5 +1,7 @@
 # OMA-MiniInfo
 
+![OMA-MiniInfo screenshot](docs/screenshot.png)
+
 ## v3 (0.4.0) — common progress status (do not build v2 or older)
 
 - Common progress status, strip-sized: no popup over the numbers. Saving, resetting position and quitting show working/done/error status phrases in the settings panel; a persistent system-read failure turns the gear into a warning sign with an explanation, and recovery is announced. Strip size, drag, click-through escapes and settings unchanged.
