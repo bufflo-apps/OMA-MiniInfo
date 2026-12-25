@@ -5,7 +5,7 @@
  "kind": "linux",
  "version": "v4",
  "display_version": "0.4.0",
- "released_at": "2026-12-24",
+ "released_at": "2026-12-25",
  "summary": "Tiny always-on-top one-line strip, numbers only: CPU % + temp, MEM %, DISK %, GPU % + temp, LAN down/up. Very small from the start, drag to move (position saved), right-click or tiny gear opens settings. Rust+Tauri, 10 themes, English default / Korean saved.",
  "category": "데스크톱·유틸리티",
  "title_ko": "OMA-MiniInfo",
